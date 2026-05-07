@@ -1,0 +1,7 @@
+install packages:
+
+npm i swiper
+npm i framer-motion
+npm i react-icons
+npx shadcn@latest add spinner
+npx shadcn@latest add sonner
